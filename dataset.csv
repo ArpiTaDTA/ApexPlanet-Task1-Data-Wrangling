@@ -1,0 +1,11 @@
+Customer_ID,Name,Age,Gender,Salary,Purchase_Amount,Join_Date
+1,Alice,25,Female,30000,2000,2022-01-15
+2,Bob,30,Male,40000,3000,2021-11-20
+3,Charlie,,Male,50000,2500,2020-05-10
+4,David,35,Male,60000,,2019-07-25
+5,Eva,28,Female,45000,2800,2023-02-14
+6,Frank,40,Male,70000,3500,2021-09-30
+7,Grace,22,Female,,1500,2022-06-18
+8,Helen,29,Female,48000,2700,2020-12-05
+9,Ian,31,Male,52000,3100,2021-03-22
+10,Jane,27,Female,43000,2900,2022-08-11
